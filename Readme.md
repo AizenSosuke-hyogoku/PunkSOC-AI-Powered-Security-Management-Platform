@@ -1,4 +1,4 @@
-# 🛡️ AI-Powered SIEM Platform
+# 🛡️ PunkSOC - AI-Powered Security Management Platform
 
 A next-generation, premium Security Information and Event Management (SIEM) system built using **FastAPI** (Backend) and **React** (Frontend). This project features centralized logging, real-time threat detection, an automated event correlation engine, incident ticket escalation, and a security analyst chat assistant powered by **Google Gemini AI**.
 
@@ -14,7 +14,7 @@ A next-generation, premium Security Information and Event Management (SIEM) syst
 ### 🎥 Video Walkthrough
 Watch the platform in action, featuring live threat simulation, real-time alert triage, and the AI Security Analyst assistant:
 
-https://github.com/devbyjitendra/AI-Powered-SIEM/raw/main/frontend/assets/AI%20SIEM%20Tool.mp4
+https://github.com/AizenSosuke-hyogoku/PunkSOC-AI-Powered-Security-Management-Platform/raw/main/frontend/assets/AI%20SIEM%20Tool.mp4
 
 ---
 
@@ -39,7 +39,7 @@ https://github.com/devbyjitendra/AI-Powered-SIEM/raw/main/frontend/assets/AI%20S
 ## 📁 Project Structure
 
 ```bash
-AI-Powered-SIEM/
+PunkSOC-AI-Powered-Security-Management-Platform/
 ├── backend/
 │   ├── app/
 │   │   ├── api/v1/endpoints/  # APIs for logs, alerts, cases, and rules
@@ -70,14 +70,14 @@ AI-Powered-SIEM/
 
 ### 1️⃣ Clone the Repository
 ```bash
-git clone https://github.com/devbyjitendra/AI-Powered-SIEM.git
+git clone https://github.com/AizenSosuke-hyogoku/PunkSOC-AI-Powered-Security-Management-Platform.git
 cd AI-Powered-SIEM
 ```
 
 ### 2️⃣ Configure Environment Variables (`.env`)
 Create a `.env` file in the root workspace folder:
 ```env
-APP_NAME="AI-Powered SIEM"
+APP_NAME="PunkSOC-AI-Powered-Security-Management-Platform"
 DEBUG=True
 GEMINI_API_KEY="YOUR_GOOGLE_GEMINI_API_KEY"
 DATABASE_URL="sqlite:///./siem_database.db"
@@ -157,6 +157,6 @@ docker-compose up --build
 
 ## 👨‍💻 Author
 
-**Jitendra Kumar**
-*   Cybersecurity Specialist & Backend Engineer
+**Harsh Kapile**
 *   Passionate about centralizing security architectures with state-of-the-art AI.
+*   CSE UnderGrad @MITWPU
